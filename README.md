@@ -1,40 +1,21 @@
-### Hi, I'm Elias 👋
+### Elias Leslie
 
-**Security & AI-automation engineer.** I build self-hosted control planes and agentic developer tooling — local-first systems with secure defaults, real tests, and honest limitations.
+**Former CISO and incident commander. I now design and build AI and security software.**
 
-I lean on agentic AI heavily, but I keep the engineering bar concrete: documented setup, runtime smoke checks, secret hygiene, and clean-install verification on every release.
+I spent 25 years in IT and cybersecurity, including 18 years at a managed service provider serving 200+ client organizations, where I rose from Director of IT to CISO and built its security program and incident-response practice. Since August 2025 I have built and run AI platforms and security software as a solo developer under SummitFlow Solutions, using coding agents as engineering tools. The projects below run together as a self-hosted platform I use every day, and I am open to building tools like these for other teams. OSCP certified.
 
-📍 Largo, Florida &nbsp;·&nbsp; 🔗 [Portfolio](https://elias-leslie.github.io/portfolio/) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/elias-leslie)
+[Portfolio](https://elias-leslie.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/elias-leslie)
 
----
-
-#### What I'm building
+#### Public projects
 
 | Project | What it is |
 | --- | --- |
-| [**A-Term**](https://github.com/elias-leslie/a-term) | Browser workspace that unifies shells, files, prompts, and notes for AI coding agents. |
-| [**Agent Hub**](https://github.com/elias-leslie/agent-hub) | Self-hosted control plane for multi-provider AI agents — routing, memory, sessions, and telemetry. |
-| [**SummitFlow**](https://github.com/elias-leslie/summitflow) | Task orchestration and verification-evidence capture for AI-assisted development. |
-| [**SHA**](https://github.com/elias-leslie/sha) | Bounded control plane for endpoint security hardening with human-in-the-loop approvals. |
-| [**Aico**](https://github.com/elias-leslie/aico) | Floating Linux desktop companion for terminal AI agents and click-to-context capture. |
-| [**Portfolio AI**](https://github.com/elias-leslie/portfolio-ai) | Full-stack investment-intelligence workspace with workflow-driven research pipelines. |
+| [**Agent Hub**](https://github.com/elias-leslie/agent-hub) | Self-hosted control plane for AI agents: model routing, memory, committee reviews, agentic tool loops, governed context delivery to coding agents and cost accounting. |
+| [**Ominull**](https://github.com/elias-leslie/ominull) | Self-hosted endpoint telemetry, detection and containment hub for Linux and Windows fleets, with Go hub and C agents. |
+| [**SummitFlow**](https://github.com/elias-leslie/summitflow) | Task orchestration and software-delivery platform that ties test, deployment and live-check evidence to the exact commit verified. |
+| [**SHA**](https://github.com/elias-leslie/sha) | Early-stage endpoint hardening control plane with mapped control packs, human approvals and no arbitrary-command path. |
+| [**Tether**](https://github.com/elias-leslie/tether) | Linux session daemon that owns durable terminal sessions for A-Term and Aico, behind a private Unix-socket API. |
+| [**A-Term**](https://github.com/elias-leslie/a-term) | Browser workspace for AI coding agents and shells, with persistent sessions, a pane grid, a file browser and mobile support. |
+| [**Aico**](https://github.com/elias-leslie/aico) | Linux desktop companion that shows terminal AI agents in floating widgets and tags on-screen context into their prompts. |
 
-#### Focus areas
-
-AI automation & agentic tooling &nbsp;·&nbsp; security automation &nbsp;·&nbsp; self-hosted infrastructure &nbsp;·&nbsp; developer experience &nbsp;·&nbsp; full-stack control planes
-
-#### Tech I work with
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
-
----
-
-📂 **[Browse the full portfolio with project case studies →](https://elias-leslie.github.io/portfolio/)**
+More detail, including private projects I can demo in an interview, is on the [portfolio](https://elias-leslie.github.io/portfolio/).
